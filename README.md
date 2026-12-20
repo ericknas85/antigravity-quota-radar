@@ -23,6 +23,10 @@ The local-first **quota control panel** for **Google Antigravity** (native side-
   <img src="assets/hud-preview.png" alt="Antigravity Quota Radar v2.0 HUD with live Cache TTL warning" width="760" />
 </p>
 
+<p align="center">
+  <img src="assets/quota-radar-demo.gif" alt="Animated demo of quota, junk-read guard and cache TTL warning" width="760" />
+</p>
+
 ---
 
 ## Honest Per-Layer Benchmark (2026-12-18)

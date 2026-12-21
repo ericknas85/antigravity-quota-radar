@@ -3,9 +3,10 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-22d3ee.svg)](LICENSE)
 [![Python 3.8+](https://img.shields.io/badge/Python-3.8%2B-34d399.svg)](https://www.python.org/)
 [![Zero Dependencies](https://img.shields.io/badge/Dependencias-Zero-34d399.svg)](#inicio-rapido)
-[![Tests](https://img.shields.io/badge/Testes-17%20passando-34d399.svg)](tests/)
+[![Tests](https://img.shields.io/badge/Testes-22%20passando-34d399.svg)](tests/)
 [![MCP App Ready](https://img.shields.io/badge/Plugin_Antigravity-Painel_Lateral_Nativo-22d3ee.svg)](#instalacao-em-um-comando--doctor)
 [![CI Matrix](https://img.shields.io/badge/CI-Ubuntu_%7C_Windows_%7C_macOS-34d399.svg)](.github/workflows/validate.yml)
+[![M8ven Score](https://m8ven.ai/badge/mcp/ericknas85-antigravity-quota-guard-6hxs79?v=7c426dd2e0c04fe14aad8976b40133c7)](https://m8ven.ai/mcp/ericknas85-antigravity-quota-guard-6hxs79?s=readme)
 
 **[Read in English](README.md)**
 
@@ -97,7 +98,7 @@ python skills/antigravity-quota-radar/scripts/bounded_run.py -- python -m unitte
 
 ## Suite de Testes (Zero Dependencias)
 
-Um unico comando executa todos os **17 testes unitarios e de integracao** cobrindo motor de cota, junk-read guard, transicoes de TTL de cache, prefix-edit guard, detector de repeticoes, exportacao MD/CSV da autopsia semanal, benchmark por camada, bounded runner, doctor, endpoints HTTP do HUD e contratos MCP JSON-RPC 2.0:
+Um unico comando executa todos os **22 testes unitarios e de integracao** cobrindo motor de cota, junk-read guard, transicoes de TTL de cache, prefix-edit guard, detector de repeticoes, exportacao MD/CSV da autopsia semanal, benchmark por camada, bounded runner, doctor, endpoints HTTP do HUD e contratos MCP JSON-RPC 2.0:
 
 ```bash
 python -m unittest discover -s tests -v

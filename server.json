@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ericknas85/antigravity-quota-radar",
+  "title": "Antigravity Quota Radar",
+  "description": "See it, prevent it, prove it: live 5h/weekly quota HUD, junk-read and cache TTL prevention, weekly autopsy, honest per-layer benchmark, and native Antigravity side-pane MCP App. Zero dependencies.",
+  "version": "2.0.0",
+  "websiteUrl": "https://github.com/ericknas85/antigravity-quota-radar",
+  "repository": {
+    "url": "https://github.com/ericknas85/antigravity-quota-radar",
+    "source": "github"
+  },
+  "license": "MIT",
+  "transport": {
+    "type": "stdio",
+    "command": "python",
+    "args": [
+      "plugin/bin/mcp_server.py"
+    ]
+  }
+}

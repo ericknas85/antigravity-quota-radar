@@ -147,6 +147,30 @@ TOOLS: List[Dict[str, Any]] = [
 ]
 
 
+# Explicit MCP hints for every tool. Values reflect real behavior:
+# - get_quota_status / open_quota_radar / run_doctor call the official `agy`
+#   CLI (network) and append to a local history file, so not read-only.
+# - Nothing deletes user data, so destructiveHint is False everywhere.
+_ANNOTATIONS = {
+    "open_quota_radar": (False, False, False, True),
+    "get_quota_status": (False, False, False, True),
+    "reset_quota_baseline": (False, False, True, True),
+    "estimate_task_tokens": (True, False, True, False),
+    "scan_junk_reads": (True, False, True, False),
+    "check_cache_ttl": (True, False, True, False),
+    "get_quota_autopsy": (True, False, True, False),
+    "run_doctor": (False, False, True, True),
+}
+for _tool in TOOLS:
+    _ro, _de, _id, _ow = _ANNOTATIONS[_tool["name"]]
+    _tool["annotations"] = {
+        "readOnlyHint": _ro,
+        "destructiveHint": _de,
+        "idempotentHint": _id,
+        "openWorldHint": _ow,
+    }
+
+
 def handle_tool_call(name: str, arguments: Optional[Dict[str, Any]] = None) -> Dict[str, Any]:
     args = arguments or {}
     try:

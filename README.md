@@ -7,6 +7,7 @@
 [![MCP App Ready](https://img.shields.io/badge/Antigravity_Plugin-Native_Side_Pane-22d3ee.svg)](#one-command-install--doctor)
 [![CI Matrix](https://img.shields.io/badge/CI-Ubuntu_%7C_Windows_%7C_macOS-34d399.svg)](.github/workflows/validate.yml)
 [![M8ven Score](https://m8ven.ai/badge/mcp/ericknas85-antigravity-quota-guard-6hxs79?v=7c426dd2e0c04fe14aad8976b40133c7)](https://m8ven.ai/mcp/ericknas85-antigravity-quota-guard-6hxs79?s=readme)
+[![Glama MCP Score](https://glama.ai/mcp/servers/ericknas85/antigravity-quota-radar/badges/score.svg)](https://glama.ai/mcp/servers/ericknas85/antigravity-quota-radar)
 
 **[Ler em Portugues (PT-BR)](README.pt-BR.md)**
 
